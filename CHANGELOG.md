@@ -5,7 +5,8 @@
 - Circuit de revue et de validation : proposé → revu par le BCZ (stock physique, lots, DLU) → approuvé par le MCZ (même zone) ou la DPS (entre zones, ou en cas de retard) → expédié → reçu ; motif obligatoire en cas de rejet ; délais et alertes de retard ; contrôle par le serveur (script schema_v19.sql).
 - Nouveau profil « Médecin chef de zone (MCZ) ».
 - Onglets « Calcul pas à pas », « Synthèse pour le GTM » (rejets, receveurs récurrents, délais, écarts) et « Règles et paramètres » ; mode démonstration sur données fictives, non enregistrées.
-- Import du stock par ESS (fichier de l’extracteur INFOMED ou tableau Excel) ; l’extraction INFOMED correspondante est en cours d’intégration.
+- Import du stock par ESS (fichier de l’extracteur INFOMED ou tableau Excel) ; données chargées province par province ; choix du mois de calcul.
+- Extracteur INFOMED : nouvelle option « Stock par ESS et par produit (6 derniers mois) », source INFOMED « État de stock par produit par formation sanitaire » (stock en fin de période, quantité dispensée, jours de rupture, CMM ajustée).
 
 ## v1.8.4 – 27 novembre 2026 (un seul jeu de filtres par écran ; COPIL filtré par province)
 - COPIL – tableau de bord exécutif : la province choisie dans le filtre du haut est appliquée (boutons « Afficher » : 26 provinces, province sélectionnée, provinces pilotes) ; tuiles, priorisation, CAPA, évolution trimestrielle et note COPIL suivent le périmètre ; en vue 26 provinces, la province du filtre est encadrée dans la priorisation.
