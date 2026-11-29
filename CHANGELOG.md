@@ -1,5 +1,8 @@
 # Historique des versions – UTGL 5P
 
+## Manuel d’utilisation 1.9.0 dans l’application – 29 novembre 2026
+- Aide & formation › Manuel d’utilisation : lien OneDrive remplacé par la version 1.9.0 (123 pages, application 1.9.3), nouveautés et sommaire mis à jour.
+
 ## v1.9.3 – 29 novembre 2026 (registre des lots et des dates de péremption des CDR)
 - Nouvel écran « Registre des lots et péremptions » (Performance & décisions) : import mensuel du registre de chaque CDR (modèle Excel commun v1.1, téléchargeable dans l’écran), contrôle ligne par ligne avec rapport d’import (lignes rejetées et motif, avertissements), province déduite de la CDR, remplacement d’un import du même mois et de la même CDR.
 - Rapports : déclarations des CDR (à jour ou en retard), lots proches de la péremption (périmés, moins de 3, 6 ou 12 mois), quantité à risque calculée selon l’ordre de sortie FEFO et la CMM de la CDR (DISMED), quantités à risque et CDR receveuses possibles dans les autres provinces (profils nationaux), ordre de sortie FEFO, rapprochement avec le stock DISMED (écart > 5 %), lots bloqués, rappelés ou périmés, synthèse nationale ; filtres et export Excel.
