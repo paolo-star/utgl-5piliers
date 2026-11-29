@@ -1,5 +1,8 @@
 # Historique des versions – UTGL 5P
 
+## Manuel d’utilisation 1.9.1 – 29 novembre 2026
+- Nouvelle section 2.10.1 (résumés et cellules cliquables des rapports de la version 1.9), tableau de la section 2.10 complété, sections 5.33 à 5.35 mises à jour, nouvelle figure (124 pages) ; hébergé dans l’application à la place de la version 1.9.0.
+
 ## v1.9.4 – 29 novembre 2026 (résumés cliquables sur les nouveaux rapports)
 - Prévention des sous-stocks et surstocks, Analyses avancées INFOMED et Registre des lots : chaque tuile de résumé est cliquable et affiche, dans le tableau, les seules lignes qu’elle résume (bandeau « Détail affiché », lien « Afficher toutes les lignes », second clic pour revenir à la liste complète) ; l’export Excel reprend les lignes affichées.
 - Cellules cliquables : un ESS ouvre ses transferts proposés ; un produit ouvre sa situation à la CDR, aux BCZ et dans les ESS (ou ses lots et son ordre de sortie FEFO dans le registre des lots) ; une zone de santé filtre le rapport sur cette zone ; dans le score de risque, chaque compteur ouvre le rapport correspondant pour la zone ; une CDR ou une province ouvre ses lots ou ses déclarations.
