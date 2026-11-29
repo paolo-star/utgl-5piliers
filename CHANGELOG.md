@@ -1,5 +1,11 @@
 # Historique des versions – UTGL 5P
 
+## v1.9.3 – 29 novembre 2026 (registre des lots et des dates de péremption des CDR)
+- Nouvel écran « Registre des lots et péremptions » (Performance & décisions) : import mensuel du registre de chaque CDR (modèle Excel commun v1.1, téléchargeable dans l’écran), contrôle ligne par ligne avec rapport d’import (lignes rejetées et motif, avertissements), province déduite de la CDR, remplacement d’un import du même mois et de la même CDR.
+- Rapports : déclarations des CDR (à jour ou en retard), lots proches de la péremption (périmés, moins de 3, 6 ou 12 mois), quantité à risque calculée selon l’ordre de sortie FEFO et la CMM de la CDR (DISMED), quantités à risque et CDR receveuses possibles dans les autres provinces (profils nationaux), ordre de sortie FEFO, rapprochement avec le stock DISMED (écart > 5 %), lots bloqués, rappelés ou périmés, synthèse nationale ; filtres et export Excel.
+- Nouveau profil « CDR (pharmacien ou gestionnaire) », rattaché à une province ; droits d’import contrôlés par le serveur (script schema_v193.sql).
+- Manuel d’utilisation 1.9.0 mis à jour (sections 3, 4.19, 5.35, 6.32, annexe D ; 123 pages).
+
 ## Manuel d’utilisation 1.9.0 – 29 novembre 2026
 - Mise à jour couvrant les versions 1.9.0 à 1.9.2 : profil MCZ et droits sur le stock par ESS et les transferts entre ESS (section 3) ; sections 4.17 (stock par ESS, CMM ajustée), 4.18 (paramètres de prévention) et 4.19 (lots et dates de péremption : registre mensuel des CDR proposé, en attente de décision) ; nouveaux écrans 5.30 à 5.34 et écran 5.35 prévu ; page « 6 bis » du rapport GTM ; procédures 6.29 à 6.32 ; limites, dépannage et glossaire mis à jour ; annexe D (modèle du registre des lots) ; nouvelles captures sur un compte de test (119 pages).
 - Modèle Excel « Registre des lots et des dates de péremption – CDR » v1.0 (proposition).
