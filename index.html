@@ -3792,6 +3792,19 @@ if('serviceWorker' in navigator)window.addEventListener('load',()=>navigator.ser
 document.addEventListener('click',async e=>{const b=e.target.closest('[data-g=install]');if(!b||!INST)return;INST.prompt();try{await INST.userChoice}catch(_){}INST=null;b.style.display='none'});
 loadingView('Vérification de la session…');RT_READY.then(route);
 })();
+// Afficher / masquer le mot de passe (icône d'œil) sur tous les champs de mot de passe : connexion, création de compte, nouveau mot de passe, mon compte
+(()=>{const EYE='<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg>';
+ const EYEX='<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 19c-7 0-11-7-11-7a18.5 18.5 0 0 1 5.06-5.94"/><path d="M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 7 11 7a18.5 18.5 0 0 1-2.16 3.19"/><path d="M14.12 14.12a3 3 0 1 1-4.24-4.24"/><path d="M1 1l22 22"/></svg>';
+ const st=document.createElement('style');st.textContent='.pwwrap{position:relative;display:block}.pwwrap>input{width:100%;padding-right:42px!important;box-sizing:border-box}.pweye{position:absolute;right:6px;top:50%;transform:translateY(-50%);background:none;border:0;padding:4px;cursor:pointer;color:#5b6b82;line-height:0;border-radius:6px}.pweye:hover,.pweye:focus-visible{color:#14284B;background:rgba(20,40,75,.08);outline:none}';document.head.appendChild(st);
+ const lab=(show)=>show?'Masquer le mot de passe':'Afficher le mot de passe';
+ function add(i){if(i.dataset.pweye)return;i.dataset.pweye='1';const w=document.createElement('span');w.className='pwwrap';i.parentNode.insertBefore(w,i);w.appendChild(i);
+  const b=document.createElement('button');b.type='button';b.className='pweye';b.innerHTML=EYE;b.setAttribute('aria-label',lab(false));b.title=lab(false);b.setAttribute('aria-pressed','false');w.appendChild(b);
+  b.addEventListener('mousedown',e=>e.preventDefault());
+  b.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();const show=i.type==='password';i.type=show?'text':'password';b.innerHTML=show?EYEX:EYE;b.setAttribute('aria-label',lab(show));b.title=lab(show);b.setAttribute('aria-pressed',String(show));i.focus()})}
+ const scan=()=>document.querySelectorAll('input[type=password]:not([data-pweye])').forEach(add);
+ new MutationObserver(scan).observe(document.documentElement,{childList:true,subtree:true});scan();
+ document.addEventListener('submit',()=>document.querySelectorAll('input[data-pweye]').forEach(i=>{i.type='password'}),true);
+})();
 </script>
 </body>
 </html>

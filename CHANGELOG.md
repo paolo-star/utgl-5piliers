@@ -1,5 +1,8 @@
 # Historique des versions – UTGL 5P
 
+## v1.9.5 – 29 novembre 2026 (afficher le mot de passe)
+- Page d’accès (connexion, création de compte, nouveau mot de passe) et « Mon compte » : icône d’œil dans chaque champ de mot de passe pour afficher ou masquer la saisie, afin de réduire les erreurs ; le mot de passe est masqué de nouveau à l’envoi du formulaire.
+
 ## Manuel d’utilisation 1.9.1 – 29 novembre 2026
 - Nouvelle section 2.10.1 (résumés et cellules cliquables des rapports de la version 1.9), tableau de la section 2.10 complété, sections 5.33 à 5.35 mises à jour, nouvelle figure (124 pages) ; hébergé dans l’application à la place de la version 1.9.0.
 
