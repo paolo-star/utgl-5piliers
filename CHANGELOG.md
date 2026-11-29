@@ -1,5 +1,12 @@
 # Historique des versions – UTGL 5P
 
+## v1.9.1 – 29 novembre 2026 (rapports détaillés BCZ et ESS ; ANAMED)
+- Nouveau rapport « Ruptures dans les ESS » : établissements de soins de santé en rupture par programme, produit et zone de santé, produits traceurs (items clés d’INFOMED, 110 produits) et non traceurs, jours de rupture ; vues par programme et produit, par zone de santé, par ESS ; un clic ouvre la liste détaillée ESS × produit ; export Excel.
+- Nouveau rapport « Situation par niveau (CDR, BCZ, ESS) » : pour la province choisie, MSD de chaque produit à la CDR (DISMED), aux BCZ et dans les ESS au regard des normes min/max, nombre d’ESS en rupture, sous le minimum et au-delà du maximum, action suggérée (distribution CDR → BCZ, BCZ → ESS, transferts entre ESS, commande, escalade ANAMED) ; détail par zone de santé par clic.
+- Transferts entre ESS : le stock du BCZ de la zone est désormais proposé comme source (BCZ → ESS) avant les ESS d’une autre zone ; propositions classées par urgence.
+- Extracteur INFOMED : l’option « stock par ESS » extrait aussi le stock des BCZ (niveau BCZ d’INFOMED).
+- Le terme « PNAM » est remplacé par « ANAMED » dans toute l’application (y compris « PNAM/ANAMED »).
+
 ## v1.9.0 – 28 novembre 2026 (transferts entre ESS)
 - Nouvel écran « Transferts entre ESS » (Performance & décisions) : propositions de transfert entre établissements de soins de santé calculées à partir du stock par ESS et par produit : CMM ajustée des jours de rupture (aide-mémoire national de quantification), mois de stock disponible, normes ESS min/max de l’outil, donneur au-delà du maximum, receveur sous le minimum ou en rupture, quantité ramenant les deux vers le milieu de la norme, contrôle de la péremption, recherche d’un donneur d’abord dans la même zone de santé, puis dans une autre zone de la province.
 - Circuit de revue et de validation : proposé → revu par le BCZ (stock physique, lots, DLU) → approuvé par le MCZ (même zone) ou la DPS (entre zones, ou en cas de retard) → expédié → reçu ; motif obligatoire en cas de rejet ; délais et alertes de retard ; contrôle par le serveur (script schema_v19.sql).
