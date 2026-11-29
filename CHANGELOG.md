@@ -1,7 +1,7 @@
 # Historique des versions – UTGL 5P
 
 ## Manuel d’utilisation 1.9.0 dans l’application – 29 novembre 2026
-- Aide & formation › Manuel d’utilisation : lien OneDrive remplacé par la version 1.9.0 (123 pages, application 1.9.3), nouveautés et sommaire mis à jour.
+- Aide & formation › Manuel d’utilisation : la version 1.9.0 (123 pages, application 1.9.3) est désormais hébergée avec l’application (boutons « Ouvrir » et « Télécharger », sans lien externe) ; nouveautés et sommaire mis à jour.
 
 ## v1.9.3 – 29 novembre 2026 (registre des lots et des dates de péremption des CDR)
 - Nouvel écran « Registre des lots et péremptions » (Performance & décisions) : import mensuel du registre de chaque CDR (modèle Excel commun v1.1, téléchargeable dans l’écran), contrôle ligne par ligne avec rapport d’import (lignes rejetées et motif, avertissements), province déduite de la CDR, remplacement d’un import du même mois et de la même CDR.
